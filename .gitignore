@@ -1,0 +1,12 @@
+# 环境相关
+.env
+.venv
+
+# 开发相关
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 数据文件
+/data/*
+!/data/.gitkeep
